@@ -1,15 +1,66 @@
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Helvetica&weight=400&size=45&duration=3500&pause=3&color=6994CDEE&center=true&vCenter=true&multiline=true&repeat=true&width=1000&height=100&lines=Welcome+to+my+GitHub🐶)](https://git.io/typing-svg)
 
-<!--
-**unionxic/unionxic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Software undergraduate at **Ajou University**, exploring efficient AI systems and reliable GPU communication.
 
-Here are some ideas to get you started:
+My work focuses on **LLM inference, KV cache offloading, and RDMA fault recovery**—understanding how data moves across hardware and what happens when communication fails.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Email](mailto:gustlrehfud@ajou.ac.kr) / [LinkedIn](https://linkedin.com/in/hyeonsik8851414)
+
+## Research
+
+### Multi-Tier KV Cache Offloading
+- Developing KV cache supply paths across local DRAM, NVMe, and remote storage using GPUDirect Storage and NVMe-oF over RDMA.
+- Implementing a C++ cuFile backend in vLLM and bandwidth-aware block placement.
+
+### RDMA Fault Characterization & Transparent Recovery
+- Validating error propagation across CPU verbs, NCCL, and NVSHMEM through fault injection.
+- Investigating safe replay conditions and prototyping QP-local recovery without application changes.
+- **Paper submitted to KSC:** *Analyzing RDMA Error Conditions and Cross-Layer Error Propagation for Transparent Recovery.*
+
+[Explore the research repository →](https://github.com/unionxic/rdma-fault-characterization)
+
+## NVIDIA Open-Source Contributions
+
+From reproducing communication failures to proposing upstream fixes.
+
+| Project | Contribution | Links |
+| :--- | :--- | :--- |
+| **NVSHMEM** | Identified incorrect CPU-proxy doorbell-record addressing; fixed internally by NVIDIA. | [Issue #117](https://github.com/NVIDIA/nvshmem/issues/117) |
+| **NVSHMEM** | Reported ignored error completions and submitted a release-build error-handling fix. | [Issue #120](https://github.com/NVIDIA/nvshmem/issues/120), [PR #127](https://github.com/NVIDIA/nvshmem/pull/127) |
+| **NCCL** | Reported GDAKI error-propagation gaps and submitted a fix for device waits and persistent host error reporting. | [Issue #2483](https://github.com/NVIDIA/nccl/issues/2483), [PR #2500](https://github.com/NVIDIA/nccl/pull/2500) |
+
+## Selected Projects
+
+**BudgetOps — Multi-Cloud Cost Management**  
+Developed NCP integration for authentication, cost retrieval, server control, and monitoring. Awarded the Top Prize at Ajou Softcon.  
+[Frontend](https://github.com/YYOAJUNG/budgetops-frontend), [Backend](https://github.com/YYOAJUNG/budgetops-backend)
+
+**Thermal Imaging-Based Industrial Safety Detection**  
+Ported a camera SDK to ARM-based Raspberry Pi and restored thermal-image collection.
+
+**Robust Vehicle Occupant Detection**  
+Built an event-driven Raspberry Pi camera node with automatic process and network recovery.
+
+## Toolbox
+
+![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-174F59?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-174F59?style=flat-square&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-174F59?style=flat-square&logo=linux&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-2AA889?style=flat-square&logo=nvidia&logoColor=white)
+![RDMA](https://img.shields.io/badge/RDMA-2AA889?style=flat-square)
+![GDS](https://img.shields.io/badge/GPUDirect_Storage-2AA889?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-174F59?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-174F59?style=flat-square&logo=git&logoColor=white)
+
+## Education & Awards
+
+**Ajou University — B.Eng. in Software**  
+Mar. 2021 – Feb. 2027 (Expected)
+
+- **Top Prize**, Ajou Softcon Capstone Design — 2025
+- **Encouragement Award**, Campus Patent Universiade — 2025
+- **Bronze Award**, Korean Society for Systems Engineering Invention Competition — 2024
+
+---
+
+Outside of systems: football, BALLAND, and Arsenal. 🔴⚪
