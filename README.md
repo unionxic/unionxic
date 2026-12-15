@@ -15,6 +15,7 @@ My work focuses on **LLM inference, KV cache offloading, and RDMA fault recovery
 ### RDMA Fault Characterization & Transparent Recovery
 - Validating error propagation across CPU verbs, NCCL, and NVSHMEM through fault injection.
 - Investigating safe replay conditions and prototyping QP-local recovery without application changes.
+- Examining how cluster health monitors interpret RDMA counters; showed on two RoCE nodes that NVSentinel reported a single RNR NAK on a successful request as a fatal node fault.
 - **Paper submitted to KSC:** *Analyzing RDMA Error Conditions and Cross-Layer Error Propagation for Transparent Recovery.*
 
 [Explore the research repository →](https://github.com/unionxic/rdma-fault-characterization)
