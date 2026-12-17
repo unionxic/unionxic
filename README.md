@@ -29,7 +29,7 @@ From reproducing communication failures to proposing upstream fixes.
 | **NVSHMEM** | Identified incorrect CPU-proxy doorbell-record addressing; fixed internally by NVIDIA. | [Issue #117](https://github.com/NVIDIA/nvshmem/issues/117) |
 | **NVSHMEM** | Reported ignored error completions and submitted a release-build error-handling fix. | [Issue #120](https://github.com/NVIDIA/nvshmem/issues/120), [PR #127](https://github.com/NVIDIA/nvshmem/pull/127) |
 | **NCCL** | Reported GDAKI error-propagation gaps and submitted a fix for device waits and persistent host error reporting. | [Issue #2483](https://github.com/NVIDIA/nccl/issues/2483), [PR #2500](https://github.com/NVIDIA/nccl/pull/2500) |
-| **NVSentinel** | Reproduced and reported false fatal node-replacement events triggered by a single RNR NAK; submitted a maintainer-approved fix across the NIC monitor and event analyzer that reclassifies the counter, clears previously recorded fatal states, and excludes it from repeated-degradation escalation. | [Issue #2729](https://github.com/NVIDIA/NVSentinel/issues/2729), [PR #2750](https://github.com/NVIDIA/NVSentinel/pull/2750) |
+| **NVSentinel** | Reproduced and reported false fatal node-replacement events triggered by a single RNR NAK; authored the merged fix across the NIC monitor and event analyzer that reclassifies the counter, clears previously recorded fatal states, and excludes it from repeated-degradation escalation. | [Issue #2729](https://github.com/NVIDIA/NVSentinel/issues/2729), [PR #2750](https://github.com/NVIDIA/NVSentinel/pull/2750) (merged) |
 
 ## Selected Projects
 
